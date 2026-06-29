@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "kaguya-hp",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "-p", "3000", "C:\\Users\\moony\\Claude\\Projects\\kaguya-hp"],
+      "port": 3000
+    }
+  ]
+}

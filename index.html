@@ -1,0 +1,2169 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>SHISHA 花月夜 -KAGUYA- | 札幌すすきのシーシャバー</title>
+  <meta name="description" content="札幌すすきののシーシャバー「SHISHA 花月夜 -KAGUYA-」。和の空間に漂う上質な水煙。予約・お問い合わせはお電話で。">
+  <meta name="keywords" content="シーシャ,水タバコ,すすきの,札幌,シーシャバー,花月夜,KAGUYA,和モダン,大人">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://shisha-kaguya.jp/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SHISHA 花月夜 -KAGUYA- | 札幌すすきのシーシャバー">
+  <meta property="og:description" content="和の空間に漂う上質な水煙。札幌すすきのシーシャバー。">
+  <meta property="og:url" content="https://shisha-kaguya.jp/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BarOrPub",
+    "name": "SHISHA 花月夜 -KAGUYA-",
+    "alternateName": "シーシャ花月夜",
+    "url": "https://shisha-kaguya.jp/",
+    "telephone": "※番号をここに入力",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "※住所をここに入力",
+      "addressLocality": "札幌市中央区",
+      "addressRegion": "北海道",
+      "postalCode": "060-0064",
+      "addressCountry": "JP"
+    },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "19:00","closes": "05:00"
+    }],
+    "sameAs": ["https://www.instagram.com/shisha_kaguya_susukino"],
+    "priceRange": "¥¥"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200;300;400;700&family=Shippori+Mincho:wght@400;700&family=Zen+Antique&family=Kaisei+Decol:wght@400;700&family=Noto+Serif+SC:wght@400;700;900&family=ZCOOL+QingKe+HuangYou&family=Noto+Serif+TC:wght@700;900&family=Noto+Sans+SC:wght@300;400&family=Noto+Sans+KR:wght@300;400&family=Ma+Shan+Zheng&family=Liu+Jian+Mao+Cao&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===========================
+       Root & Reset
+    =========================== */
+    :root {
+      --ink:       #1a1612;
+      --ink-deep:  #100e0b;
+      --ink-mid:   #2a251e;
+      --amber:     #c8922a;
+      --amber-lt:  #e0b55a;
+      --amber-dk:  #8a6018;
+      --cream:     #f2e8d4;
+      --cream-dim: #b8a882;
+      --paper:     #f7f0e4;
+      --border:    rgba(200,146,42,0.28);
+      --glow:      0 0 60px rgba(200,146,42,0.18);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Noto Serif JP', 'Shippori Mincho', serif;
+      background: var(--ink-deep);
+      color: var(--cream);
+      overflow-x: hidden;
+      line-height: 1.9;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: var(--amber); text-decoration: none; transition: opacity .2s; }
+    a:hover { opacity: .75; }
+
+    /* ===========================
+       Japanese pattern overlay
+    =========================== */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image:
+        repeating-linear-gradient(
+          45deg,
+          transparent,
+          transparent 28px,
+          rgba(200,146,42,0.025) 28px,
+          rgba(200,146,42,0.025) 29px
+        ),
+        repeating-linear-gradient(
+          -45deg,
+          transparent,
+          transparent 28px,
+          rgba(200,146,42,0.025) 28px,
+          rgba(200,146,42,0.025) 29px
+        );
+    }
+
+    /* ===========================
+       Language Bar
+    =========================== */
+    .lang-bar {
+      display: flex;
+      align-items: center;
+      gap: 0;
+    }
+    .lang-btn {
+      padding: 8px 14px;
+      font-size: 13px;
+      font-family: 'Noto Serif JP', serif;
+      letter-spacing: .08em;
+      cursor: pointer;
+      background: none;
+      border: none;
+      color: var(--cream-dim);
+      transition: all .2s;
+    }
+    .lang-btn.active, .lang-btn:hover { color: var(--amber); }
+
+    /* ===========================
+       Navigation
+    =========================== */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 900;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 48px;
+      transition: background .4s, backdrop-filter .4s;
+    }
+    nav.scrolled {
+      background: rgba(16,14,11,0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .nav-logo img {
+      height: 46px;
+      width: 46px;
+      border-radius: 50%;
+      object-fit: cover;
+      filter: drop-shadow(0 0 8px rgba(200,146,42,0.5));
+    }
+    /* SVG fallback logo */
+    .nav-logo-svg {
+      height: 46px;
+      width: 46px;
+    }
+    .nav-logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+    .nav-logo-text .ja {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 17px;
+      color: var(--cream);
+      letter-spacing: .15em;
+    }
+    .nav-logo-text .en {
+      font-size: 9px;
+      letter-spacing: .35em;
+      color: var(--amber);
+      text-transform: uppercase;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 36px;
+      list-style: none;
+    }
+    .nav-links a {
+      font-size: 12px;
+      letter-spacing: .18em;
+      color: var(--cream-dim);
+      transition: color .2s;
+      font-weight: 300;
+    }
+    .nav-links a:hover { color: var(--amber); }
+    .nav-reserve {
+      border: 1px solid var(--amber) !important;
+      color: var(--amber) !important;
+      padding: 8px 22px !important;
+      letter-spacing: .15em !important;
+      transition: all .3s !important;
+    }
+    .nav-reserve:hover { background: var(--amber) !important; color: var(--ink-deep) !important; opacity: 1 !important; }
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+    }
+    .hamburger span {
+      display: block; width: 24px; height: 1px;
+      background: var(--amber);
+      transition: all .3s;
+    }
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(16,14,11,0.98);
+      z-index: 800;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 36px;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 24px;
+      letter-spacing: .25em;
+      color: var(--cream);
+    }
+    .mobile-close {
+      position: absolute; top: 20px; right: 24px;
+      font-size: 28px; background: none; border: none;
+      color: var(--amber); cursor: pointer;
+    }
+
+    /* ===========================
+       Hero
+    =========================== */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding-top: 80px;
+      padding-bottom: 100px;
+      text-align: center;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 60% 70% at 50% 40%, rgba(200,146,42,0.13) 0%, transparent 70%),
+        radial-gradient(ellipse 100% 100% at 50% 100%, rgba(200,146,42,0.06) 0%, transparent 60%),
+        linear-gradient(180deg, #100e0b 0%, #1a1612 50%, #100e0b 100%);
+    }
+    /* Floating ink dust */
+    .dust { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+    .dust-p {
+      position: absolute;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(200,146,42,0.4), transparent 70%);
+      animation: driftUp linear forwards;
+    }
+    .dust-p.white {
+      background: radial-gradient(circle, rgba(255,255,255,0.25), transparent 70%);
+    }
+    .dust-p.large {
+      background: radial-gradient(circle, rgba(200,146,42,0.18), transparent 65%);
+      filter: blur(2px);
+    }
+    @keyframes driftUp {
+      0%   { transform: translateY(0) translateX(0) scale(1); opacity: 0; }
+      12%  { opacity: var(--op, .5); }
+      80%  { opacity: .06; }
+      100% { transform: translateY(-110vh) translateX(var(--dx,20px)) scale(var(--sc,2.5)); opacity: 0; }
+    }
+
+    /* Enso circle decoration */
+    /* 月SVGはロゴラッパー内で同心円に配置 */
+    .hero-enso {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 230%;
+      height: 230%;
+      opacity: .85;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 0 20px;
+    }
+    .hero-logo {
+      width: min(300px, 65vw);
+      height: min(300px, 65vw);
+      border-radius: 50%;
+      overflow: hidden;
+      margin: 0 auto 32px;
+      opacity: 0;
+      animation: fadeUp .8s .2s forwards;
+      filter: drop-shadow(0 0 24px rgba(200,146,42,0.45));
+    }
+    .hero-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      filter: drop-shadow(0 0 24px rgba(200,146,42,0.45));
+    }
+    .hero-label {
+      font-size: 10px;
+      letter-spacing: .5em;
+      text-transform: uppercase;
+      color: var(--amber);
+      margin-bottom: 18px;
+      opacity: 0;
+      animation: fadeUp .8s .4s forwards;
+    }
+    .hero-title-ja {
+      font-family: 'Shippori Mincho', serif;
+      font-size: clamp(52px, 11vw, 110px);
+      font-weight: 700;
+      color: var(--cream);
+      letter-spacing: .15em;
+      line-height: 1;
+      text-shadow: 0 0 80px rgba(200,146,42,0.3);
+      opacity: 0;
+      animation: fadeUp .8s .55s forwards;
+    }
+    .hero-title-en {
+      font-size: clamp(11px, 1.8vw, 16px);
+      letter-spacing: .55em;
+      color: var(--amber);
+      margin-top: 14px;
+      opacity: 0;
+      animation: fadeUp .8s .7s forwards;
+    }
+    .hero-brush {
+      width: 160px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--amber), transparent);
+      margin: 28px auto;
+      opacity: 0;
+      animation: fadeUp .6s .85s forwards;
+    }
+    .hero-copy {
+      font-size: clamp(13px, 2vw, 15px);
+      font-weight: 300;
+      color: var(--cream-dim);
+      letter-spacing: .12em;
+      line-height: 2.2;
+      opacity: 0;
+      animation: fadeUp .8s .95s forwards;
+      max-width: 420px;
+      margin: 0 auto 36px;
+    }
+    .hero-btns {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 80px;
+      opacity: 0;
+      animation: fadeUp .8s 1.1s forwards;
+    }
+    .btn-amber {
+      background: var(--amber);
+      color: var(--ink-deep);
+      padding: 14px 38px;
+      font-family: 'Noto Serif JP', serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .2em;
+      border: none;
+      cursor: pointer;
+      transition: all .3s;
+      display: inline-block;
+    }
+    .btn-amber:hover { background: var(--amber-lt); transform: translateY(-2px); box-shadow: 0 8px 30px rgba(200,146,42,0.35); opacity: 1; }
+    .btn-waku {
+      border: 1px solid var(--amber);
+      color: var(--amber);
+      padding: 13px 38px;
+      font-family: 'Noto Serif JP', serif;
+      font-size: 13px;
+      letter-spacing: .2em;
+      transition: all .3s;
+      display: inline-block;
+    }
+    .btn-waku:hover { background: rgba(200,146,42,0.1); transform: translateY(-2px); opacity: 1; }
+    @keyframes fadeUp {
+      from { opacity:0; transform: translateY(20px); }
+      to   { opacity:1; transform: translateY(0); }
+    }
+    /* shisha.jpg 背景レイヤー */
+    .hero-shisha-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      opacity: 0.32;
+    }
+    .hero-shisha-bg img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 75%;
+    }
+    .hero-shisha-bg::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(to bottom, rgba(16,14,11,0.65) 0%, transparent 30%, transparent 65%, rgba(16,14,11,0.35) 100%),
+        radial-gradient(ellipse 80% 80% at 50% 50%, transparent 45%, rgba(16,14,11,0.55) 100%);
+    }
+    /* SHISHA BAR ラベル（ロゴ上） */
+    .hero-shisha-label {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 24px;
+      opacity: 0;
+      animation: fadeUp .8s .1s forwards;
+    }
+    .hero-shisha-label-en {
+      font-size: clamp(13px, 2vw, 22px);
+      letter-spacing: .6em;
+      color: var(--amber);
+      text-transform: uppercase;
+      text-shadow: 0 0 20px rgba(200,146,42,0.8), 0 0 40px rgba(200,146,42,0.4);
+    }
+    .hero-shisha-label-ja {
+      font-family: 'Shippori Mincho', serif;
+      font-size: clamp(16px, 2.8vw, 28px);
+      color: var(--cream);
+      letter-spacing: .35em;
+      font-weight: 700;
+      text-shadow: 0 0 30px rgba(200,146,42,0.7), 0 2px 8px rgba(0,0,0,0.8), 0 0 80px rgba(200,146,42,0.3);
+    }
+    @keyframes kaguyaAppear {
+      0%   { opacity: 0; transform: translateY(24px) scale(0.93); filter: blur(10px); }
+      60%  { opacity: 1; filter: blur(0); }
+      100% { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
+    }
+    @keyframes kaguyaGlow {
+      0%, 100% { text-shadow: 0 0 40px rgba(200,146,42,0.6), 0 2px 16px rgba(0,0,0,0.95), 0 0 100px rgba(200,146,42,0.25); }
+      50%       { text-shadow: 0 0 80px rgba(200,146,42,1), 0 2px 16px rgba(0,0,0,0.95), 0 0 180px rgba(200,146,42,0.7), 0 0 300px rgba(200,146,42,0.3), 0 0 500px rgba(200,146,42,0.1); }
+    }
+    .hero-main-title {
+      font-family: 'Noto Serif TC', serif;
+      font-size: clamp(36px, 6vw, 72px);
+      letter-spacing: .25em;
+      font-weight: 900;
+      line-height: 1.1;
+      color: var(--amber);
+      animation: kaguyaAppear 1.8s cubic-bezier(.22,1,.36,1) 0.4s both,
+                 kaguyaGlow 3s ease-in-out 2.2s infinite;
+    }
+    .hero-main-title ruby {
+      ruby-align: center;
+      ruby-position: under;
+    }
+    .hero-main-title rt {
+      margin-top: 6px;
+    }
+    .hero-main-title rt {
+      font-family: 'Shippori Mincho', serif;
+      font-size: .28em;
+      font-weight: 700;
+      color: #ffffff;
+      opacity: 0.7;
+      letter-spacing: .1em;
+      text-shadow: 0 0 16px rgba(255,255,255,0.6);
+    }
+    .hero-shisha-label-line {
+      font-size: clamp(28px, 4vw, 42px);
+      color: var(--amber);
+      margin-top: 8px;
+      margin-bottom: 12px;
+      text-shadow: 0 0 20px rgba(200,146,42,0.8);
+      line-height: 1;
+    }
+    .scroll-down {
+      position: absolute;
+      bottom: 32px; left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      opacity: 0;
+      animation: fadeUp .6s 1.4s forwards;
+    }
+    .scroll-down span {
+      font-size: 9px;
+      letter-spacing: .35em;
+      color: var(--cream-dim);
+      writing-mode: horizontal-tb;
+    }
+    .scroll-line {
+      width: 1px; height: 48px;
+      background: linear-gradient(to bottom, var(--amber), transparent);
+      animation: pulse 1.6s ease-in-out infinite;
+    }
+    .scroll-hint {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      padding: 32px 0 48px;
+      opacity: .55;
+    }
+    .scroll-hint span {
+      font-size: 9px;
+      letter-spacing: .35em;
+      color: var(--cream-dim);
+    }
+    .scroll-hint .scroll-line {
+      height: 36px;
+    }
+    @keyframes pulse { 0%,100%{opacity:.3} 50%{opacity:1} }
+
+    /* ===========================
+       Section base
+    =========================== */
+    section { padding: 100px 24px; position: relative; z-index: 1; }
+    .sec-inner { max-width: 1080px; margin: 0 auto; }
+    .sec-kigo {
+      font-size: 9px;
+      letter-spacing: .5em;
+      text-transform: uppercase;
+      color: var(--amber);
+      margin-bottom: 10px;
+    }
+    .sec-title-ja {
+      font-family: 'Shippori Mincho', serif;
+      font-size: clamp(26px, 5vw, 48px);
+      font-weight: 700;
+      color: var(--cream);
+      letter-spacing: .18em;
+      margin-bottom: 8px;
+    }
+    .sec-title-en {
+      font-size: 11px;
+      letter-spacing: .4em;
+      color: var(--amber);
+      text-transform: uppercase;
+      margin-bottom: 36px;
+    }
+    .washi-line {
+      width: 48px; height: 1px;
+      background: var(--amber);
+      margin-bottom: 44px;
+    }
+    /* Reveal */
+    .reveal { opacity:0; transform:translateY(28px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.vis { opacity:1; transform:translateY(0); }
+
+    /* ===========================
+       Concept strip (between hero & about)
+    =========================== */
+    .concept-strip {
+      background: #2a1c06;
+      padding: 0;
+      overflow: hidden;
+      position: relative;
+      z-index: 2;
+      cursor: default;
+      user-select: none;
+      border-top: 1px solid rgba(200,146,42,0.2);
+      border-bottom: 1px solid rgba(200,146,42,0.2);
+    }
+    .concept-ticker {
+      display: flex;
+      gap: 0;
+      animation: ticker 22s linear infinite;
+      white-space: nowrap;
+      pointer-events: none;
+    }
+    .concept-ticker span {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 12px;
+      letter-spacing: .4em;
+      color: rgba(200,146,42,0.75);
+      padding: 14px 40px;
+      border-right: 1px solid rgba(200,146,42,0.15);
+    }
+    @keyframes ticker { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
+
+    /* ===========================
+       About
+    =========================== */
+    #about { background: var(--ink-deep); }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+    .about-visual { position: relative; }
+    .about-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 3/4;
+      background: linear-gradient(135deg, #201c16, #141209);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    /* Corner brackets */
+    .about-frame::before, .about-frame::after {
+      content: '';
+      position: absolute;
+      width: 56px; height: 56px;
+      border-color: var(--amber);
+      border-style: solid;
+    }
+    .about-frame::before { top: -1px; left: -1px; border-width: 1px 0 0 1px; }
+    .about-frame::after  { bottom: -1px; right: -1px; border-width: 0 1px 1px 0; }
+    .about-inner-brackets::before,
+    .about-inner-brackets::after {
+      content: '';
+      position: absolute;
+      width: 56px; height: 56px;
+      border-color: var(--amber);
+      border-style: solid;
+    }
+    .about-inner-brackets::before { top: -1px; right: -1px; border-width: 1px 1px 0 0; }
+    .about-inner-brackets::after  { bottom: -1px; left: -1px; border-width: 0 0 1px 1px; }
+    .about-logo-large {
+      width: 80%;
+      border-radius: 50%;
+      object-fit: cover;
+      filter: drop-shadow(0 0 30px rgba(200,146,42,0.4));
+    }
+    /* Fallback if no logo img */
+    .about-enso-fallback {
+      width: 65%;
+      opacity: .9;
+    }
+    .about-dust-container {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 1;
+      border-radius: inherit;
+    }
+    .about-dust-container .dust-p {
+      position: absolute;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(200,146,42,0.9) 0%, rgba(200,146,42,0) 100%);
+      animation: driftUp linear forwards;
+      pointer-events: none;
+    }
+    .about-dust-container .dust-p.white {
+      background: radial-gradient(circle, rgba(242,232,212,0.8) 0%, rgba(242,232,212,0) 100%);
+    }
+    .about-glow {
+      position: absolute;
+      bottom: 0; left: 50%;
+      transform: translateX(-50%);
+      width: 80%; height: 40%;
+      background: radial-gradient(ellipse at 50% 100%, rgba(200,146,42,0.18), transparent 70%);
+    }
+    .about-text p {
+      font-size: 14.5px;
+      font-weight: 300;
+      color: var(--cream-dim);
+      line-height: 2.2;
+      margin-bottom: 22px;
+      letter-spacing: .04em;
+    }
+    .about-specs {
+      margin-top: 36px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+    }
+    .spec-item {
+      background: var(--ink-deep);
+      padding: 16px 20px;
+    }
+    .spec-label {
+      font-size: 9px;
+      letter-spacing: .3em;
+      color: var(--amber);
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+    .spec-val {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 14px;
+      color: var(--cream);
+      letter-spacing: .08em;
+    }
+
+    /* ===========================
+       Menu
+    =========================== */
+    #menu { background: var(--ink-mid); }
+    .menu-tabs {
+      display: flex;
+      gap: 0;
+      margin-bottom: 44px;
+      border-bottom: 1px solid var(--border);
+    }
+    .menu-tab {
+      padding: 12px 32px;
+      font-family: 'Shippori Mincho', serif;
+      font-size: 13px;
+      letter-spacing: .2em;
+      cursor: pointer;
+      background: none;
+      border: none;
+      color: var(--cream-dim);
+      border-bottom: 2px solid transparent;
+      margin-bottom: -1px;
+      transition: all .2s;
+    }
+    .menu-tab.active { color: var(--amber); border-bottom-color: var(--amber); }
+    .menu-panel { display: none; }
+    .menu-panel.active {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+    }
+    .menu-card {
+      background: var(--ink-deep);
+      padding: 30px 28px;
+      transition: all .3s;
+      position: relative;
+    }
+    .menu-card-img {
+      width: calc(100% + 56px);
+      margin: -30px -28px 20px;
+      overflow: hidden;
+      height: 200px;
+    }
+    .menu-card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+    .menu-card:hover { background: #1e1a13; }
+    .menu-card-num {
+      position: absolute;
+      top: 22px; right: 22px;
+      font-size: 28px;
+      font-family: 'Shippori Mincho', serif;
+      color: rgba(200,146,42,0.15);
+      line-height: 1;
+    }
+    .menu-card-name {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 17px;
+      color: var(--cream);
+      letter-spacing: .1em;
+      margin-bottom: 4px;
+    }
+    .menu-card-ruby {
+      font-size: 10px;
+      letter-spacing: .25em;
+      color: var(--amber);
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .menu-card-desc {
+      font-size: 12px;
+      color: var(--cream-dim);
+      line-height: 2;
+      margin-bottom: 20px;
+      font-weight: 300;
+    }
+    .menu-card-price {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 20px;
+      color: var(--amber);
+    }
+    .menu-card-price small { font-size: 12px; color: var(--cream-dim); font-weight: 300; }
+    .menu-note {
+      margin-top: 28px;
+      padding: 18px 24px;
+      border-left: 2px solid var(--amber);
+      background: rgba(200,146,42,0.04);
+      font-size: 11.5px;
+      color: var(--cream-dim);
+      line-height: 2;
+      letter-spacing: .04em;
+    }
+
+    /* ===========================
+       Reserve
+    =========================== */
+    #reserve {
+      background: var(--ink-deep);
+      text-align: center;
+      padding: 90px 24px;
+      position: relative;
+      overflow: hidden;
+    }
+    #reserve::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse 80% 80% at 50% 50%, rgba(200,146,42,0.1), transparent 70%);
+    }
+    /* Large background DM icon */
+    .reserve-bg-icon {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 280px; height: 280px;
+      opacity: 0.045;
+      pointer-events: none;
+      z-index: 1;
+    }
+    .reserve-inner { position: relative; z-index: 2; }
+    .reserve-phone-num {
+      font-family: 'Shippori Mincho', serif;
+      font-size: clamp(34px, 7vw, 64px);
+      color: var(--amber);
+      letter-spacing: .08em;
+      margin: 20px 0;
+    }
+    .reserve-hours {
+      font-size: 12px;
+      color: var(--cream-dim);
+      letter-spacing: .18em;
+      margin-bottom: 32px;
+    }
+    .reserve-form {
+      width: 100%;
+      max-width: 560px;
+      margin: 32px auto 0;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      text-align: left;
+    }
+    .reserve-form .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .reserve-form .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .reserve-form label {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 12px;
+      letter-spacing: .2em;
+      color: var(--cream-dim);
+    }
+    .reserve-form label span.req {
+      color: var(--amber);
+      margin-left: 4px;
+    }
+    .reserve-form input,
+    .reserve-form textarea,
+    .reserve-form select {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(200,146,42,0.3);
+      border-radius: 2px;
+      color: var(--cream);
+      font-family: 'Noto Serif JP', serif;
+      font-size: 14px;
+      padding: 10px 14px;
+      outline: none;
+      transition: border-color .2s;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .reserve-form input:focus,
+    .reserve-form textarea:focus,
+    .reserve-form select:focus {
+      border-color: rgba(200,146,42,0.8);
+    }
+    .reserve-form textarea {
+      resize: vertical;
+      min-height: 90px;
+    }
+    .reserve-form select option {
+      background: #1a1612;
+      color: var(--cream);
+    }
+    .reserve-form .btn-form {
+      margin-top: 8px;
+      background: transparent;
+      border: 1px solid var(--amber);
+      color: var(--amber);
+      font-family: 'Shippori Mincho', serif;
+      font-size: 13px;
+      letter-spacing: .3em;
+      padding: 14px 40px;
+      cursor: pointer;
+      transition: background .2s, color .2s;
+      align-self: center;
+    }
+    .reserve-form .btn-form:hover {
+      background: var(--amber);
+      color: var(--ink);
+    }
+    .form-success {
+      display: none;
+      font-family: 'Shippori Mincho', serif;
+      font-size: 14px;
+      letter-spacing: .2em;
+      color: var(--amber);
+      margin-top: 24px;
+      text-align: center;
+    }
+
+    /* ===========================
+       Instagram
+    =========================== */
+    #instagram { background: var(--ink-mid); }
+    .ig-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+      margin-bottom: 32px;
+    }
+    .ig-cell {
+      aspect-ratio: 1;
+      background: var(--ink-deep);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 36px;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: all .3s;
+    }
+    .ig-cell::after {
+      content: 'View';
+      position: absolute; inset: 0;
+      background: rgba(200,146,42,0.88);
+      color: var(--ink-deep);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Shippori Mincho', serif;
+      font-size: 13px;
+      letter-spacing: .25em;
+      opacity: 0;
+      transition: opacity .3s;
+    }
+    .ig-cell:hover::after { opacity: 1; }
+    .ig-follow-wrap { text-align: center; }
+    .ig-follow-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      border: 1px solid var(--amber);
+      color: var(--amber);
+      padding: 13px 36px;
+      font-family: 'Shippori Mincho', serif;
+      font-size: 13px;
+      letter-spacing: .2em;
+      transition: all .3s;
+    }
+    .ig-follow-btn:hover { background: rgba(200,146,42,0.1); opacity: 1; }
+
+    /* ===========================
+       News
+    =========================== */
+    #news { background: var(--ink-deep); padding: 70px 24px; }
+    .news-list { list-style: none; }
+    .news-item {
+      display: grid;
+      grid-template-columns: 90px 60px 1fr;
+      gap: 20px;
+      align-items: start;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--border);
+      transition: padding-left .2s;
+    }
+    .news-item:hover { padding-left: 8px; }
+    .news-date { font-size: 11px; color: var(--amber); letter-spacing: .1em; padding-top: 3px; }
+    .news-tag {
+      font-size: 9px;
+      letter-spacing: .12em;
+      border: 1px solid var(--amber);
+      color: var(--amber);
+      padding: 2px 8px;
+      text-align: center;
+      margin-top: 2px;
+    }
+    .news-title { font-size: 13.5px; color: var(--cream); line-height: 1.8; font-weight: 300; letter-spacing: .04em; }
+
+    /* ===========================
+       Access
+    =========================== */
+    #access { background: var(--ink-mid); }
+    .access-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 60px;
+      align-items: start;
+    }
+    .access-list { list-style: none; }
+    .access-row {
+      display: flex;
+      gap: 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .access-th {
+      font-size: 10px;
+      letter-spacing: .2em;
+      color: var(--amber);
+      text-transform: uppercase;
+      padding: 16px 20px 16px 0;
+      min-width: 100px;
+      font-weight: 400;
+    }
+    .access-td {
+      font-size: 13.5px;
+      color: var(--cream-dim);
+      padding: 16px 0;
+      line-height: 1.8;
+      font-weight: 300;
+      letter-spacing: .04em;
+    }
+    .map-wrap {
+      position: relative;
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+    .map-wrap::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--amber), transparent);
+      z-index: 2;
+    }
+    .map-wrap iframe {
+      width: 100%;
+      height: 380px;
+      display: block;
+      filter: grayscale(0.5) sepia(0.2) contrast(1.1);
+    }
+
+    /* ===========================
+       Recruit
+    =========================== */
+    #recruit { background: var(--ink-deep); }
+    .recruit-wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      border: 1px solid var(--border);
+      position: relative;
+    }
+    .recruit-header {
+      background: var(--amber);
+      padding: 20px 36px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .recruit-header-title {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 20px;
+      color: var(--ink-deep);
+      letter-spacing: .2em;
+    }
+    .recruit-now {
+      font-size: 10px;
+      letter-spacing: .2em;
+      color: var(--ink-deep);
+      border: 1px solid var(--ink-deep);
+      padding: 4px 12px;
+    }
+    .recruit-body { padding: 36px; }
+    .recruit-row {
+      display: flex;
+      gap: 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .recruit-th {
+      font-size: 10px;
+      letter-spacing: .18em;
+      color: var(--amber);
+      text-transform: uppercase;
+      padding: 16px 24px 16px 0;
+      min-width: 110px;
+      font-weight: 400;
+    }
+    .recruit-td {
+      font-size: 13.5px;
+      color: var(--cream-dim);
+      padding: 16px 0;
+      line-height: 1.8;
+      font-weight: 300;
+    }
+    .recruit-cta {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      margin-top: 32px;
+      flex-wrap: wrap;
+    }
+
+    /* ===========================
+       Footer
+    =========================== */
+    footer {
+      background: #0a0907;
+      padding: 64px 24px 32px;
+      text-align: center;
+      border-top: 1px solid var(--border);
+      position: relative; z-index: 1;
+    }
+    .footer-logo-img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin: 0 auto 12px;
+      filter: drop-shadow(0 0 12px rgba(200,146,42,0.35));
+    }
+    .footer-name {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 18px;
+      color: var(--cream);
+      letter-spacing: .25em;
+      margin-bottom: 4px;
+    }
+    .footer-ruby {
+      font-size: 10px;
+      letter-spacing: .45em;
+      color: var(--amber);
+      margin-bottom: 36px;
+      text-transform: uppercase;
+    }
+    .footer-nav {
+      display: flex;
+      justify-content: center;
+      gap: 32px;
+      flex-wrap: wrap;
+      margin-bottom: 32px;
+      list-style: none;
+    }
+    .footer-nav a { font-size: 11px; letter-spacing: .18em; color: var(--cream-dim); }
+    .footer-nav a:hover { color: var(--amber); }
+    .footer-sns {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 40px;
+    }
+    .footer-sns a {
+      width: 38px; height: 38px;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--cream-dim);
+      transition: all .3s;
+    }
+    .footer-sns a:hover { border-color: var(--amber); color: var(--amber); background: rgba(200,146,42,0.08); opacity: 1; }
+    .footer-copy {
+      font-size: 10px;
+      color: var(--cream-dim);
+      letter-spacing: .12em;
+      opacity: .5;
+    }
+
+    /* ===========================
+       Float buttons
+    =========================== */
+    .float-btns {
+      position: fixed;
+      bottom: 24px; right: 24px;
+      z-index: 800;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      align-items: flex-end;
+    }
+    .float-ig {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--ink-deep);
+      border: 1px solid var(--amber);
+      color: var(--amber);
+      padding: 10px 18px;
+      font-family: 'Noto Serif JP', serif;
+      font-size: 11px;
+      letter-spacing: .12em;
+      transition: all .3s;
+    }
+    .float-ig:hover { background: rgba(200,146,42,0.1); opacity: 1; }
+    .float-tel {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--amber);
+      color: var(--ink-deep);
+      padding: 12px 22px;
+      font-family: 'Noto Serif JP', serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .15em;
+      box-shadow: 0 4px 24px rgba(200,146,42,0.4);
+      transition: all .3s;
+    }
+    .float-tel:hover { background: var(--amber-lt); transform: translateY(-2px); opacity: 1; }
+
+    /* ===========================
+       Responsive
+    =========================== */
+    @media (max-width: 768px) {
+      nav { padding: 14px 20px; }
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .lang-bar { bottom: 0; top: auto; border-radius: 6px 0 0 0; border-top: 1px solid var(--border); border-bottom: none; }
+
+      .about-grid { grid-template-columns: 1fr; gap: 40px; }
+      .about-specs { grid-template-columns: 1fr 1fr; }
+      .about-visual { max-width: 280px; margin: 0 auto; }
+
+      .access-grid { grid-template-columns: 1fr; }
+      .ig-grid { grid-template-columns: repeat(2,1fr); }
+
+      .recruit-body { padding: 24px 18px; }
+      .recruit-row { flex-direction: column; gap: 0; }
+      .recruit-th { padding-bottom: 0; border: none; }
+      .recruit-td { padding-top: 4px; }
+
+      .news-item { grid-template-columns: 80px 1fr; }
+      .news-tag { display: none; }
+
+      .float-btns { bottom: 60px; }
+      section { padding: 70px 20px; }
+    }
+
+    /* ===========================
+       Language visibility
+    =========================== */
+    [data-lang] { display: none; }
+    [data-lang="ja"] { display: revert; }
+    span[data-lang="ja"] { display: inline; }
+    html[lang="en"] [data-lang="en"],
+    html[lang="zh"] [data-lang="zh"],
+    html[lang="ko"] [data-lang="ko"] { display: revert; }
+    html[lang="en"] span[data-lang="en"],
+    html[lang="zh"] span[data-lang="zh"],
+    html[lang="ko"] span[data-lang="ko"] { display: inline; }
+    html[lang="ja"] [data-lang]:not([data-lang="ja"]) { display: none !important; }
+    html[lang="en"] [data-lang]:not([data-lang="en"]) { display: none !important; }
+    html[lang="zh"] [data-lang]:not([data-lang="zh"]) { display: none !important; }
+    html[lang="ko"] [data-lang]:not([data-lang="ko"]) { display: none !important; }
+    html[lang="ja"] span[data-lang]:not([data-lang="ja"]) { display: none !important; }
+    html[lang="en"] span[data-lang]:not([data-lang="en"]) { display: none !important; }
+    html[lang="zh"] span[data-lang]:not([data-lang="zh"]) { display: none !important; }
+    html[lang="ko"] span[data-lang]:not([data-lang="ko"]) { display: none !important; }
+    html[lang="ja"] [data-lang="ja"],
+    html[lang="en"] [data-lang="en"],
+    html[lang="zh"] [data-lang="zh"],
+    html[lang="ko"] [data-lang="ko"] { display: revert; }
+    html[lang="ja"] span[data-lang="ja"],
+    html[lang="en"] span[data-lang="en"],
+    html[lang="zh"] span[data-lang="zh"],
+    html[lang="ko"] span[data-lang="ko"] { display: inline; }
+  </style>
+</head>
+<body>
+
+
+  <!-- Nav -->
+  <nav id="nav">
+    <a href="#hero" class="nav-logo" style="text-decoration:none;cursor:pointer;">
+      <!-- ロゴ画像を logo.png として同フォルダに保存してください -->
+      <img src="logo.png" alt="花月夜 KAGUYA" class="nav-logo-img" onerror="this.style.display='none'; document.getElementById('navEnso').style.display='block'">
+      <svg id="navEnso" style="display:none" class="nav-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="44" fill="none" stroke="#c8922a" stroke-width="3.5" stroke-dasharray="240 40" stroke-linecap="round"/>
+        <text x="50" y="52" text-anchor="middle" dominant-baseline="middle" font-family="'Shippori Mincho',serif" font-size="22" fill="#f2e8d4" letter-spacing="2">夜</text>
+      </svg>
+      <div class="nav-logo-text">
+        <span class="ja">花月夜</span>
+        <span class="en">-KAGUYA-</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about"><span data-lang="ja">店舗情報</span><span data-lang="en">About</span><span data-lang="zh">关于</span><span data-lang="ko">소개</span></a></li>
+      <li><a href="#seats"><span data-lang="ja">座席</span><span data-lang="en">Seating</span><span data-lang="zh">座位</span><span data-lang="ko">좌석</span></a></li>
+      <li><a href="#menu"><span data-lang="ja">メニュー</span><span data-lang="en">Menu</span><span data-lang="zh">菜单</span><span data-lang="ko">메뉴</span></a></li>
+      <li><a href="#instagram">Instagram</a></li>
+      <li><a href="#access"><span data-lang="ja">アクセス</span><span data-lang="en">Access</span><span data-lang="zh">交通</span><span data-lang="ko">오시는 길</span></a></li>
+      <li><a href="#recruit"><span data-lang="ja">求人</span><span data-lang="en">Careers</span><span data-lang="zh">招聘</span><span data-lang="ko">채용</span></a></li>
+      <li><a href="#reserve" class="nav-reserve"><span data-lang="ja">予約する</span><span data-lang="en">Reserve</span><span data-lang="zh">预约</span><span data-lang="ko">예약</span></a></li>
+    </ul>
+    <div class="lang-bar">
+      <button class="lang-btn active" onclick="setLang('ja')">日</button>
+      <button class="lang-btn" onclick="setLang('en')">EN</button>
+      <button class="lang-btn" onclick="setLang('zh')">中</button>
+      <button class="lang-btn" onclick="setLang('ko')">한</button>
+    </div>
+    <button class="hamburger" id="hbBtn"><span></span><span></span><span></span></button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose">✕</button>
+    <a href="#about" onclick="closeMM()"><span data-lang="ja">店舗情報</span><span data-lang="en">About</span><span data-lang="zh">关于</span><span data-lang="ko">소개</span></a>
+    <a href="#seats" onclick="closeMM()"><span data-lang="ja">座席</span><span data-lang="en">Seating</span><span data-lang="zh">座位</span><span data-lang="ko">좌석</span></a>
+    <a href="#menu" onclick="closeMM()"><span data-lang="ja">メニュー</span><span data-lang="en">Menu</span><span data-lang="zh">菜单</span><span data-lang="ko">메뉴</span></a>
+    <a href="#instagram" onclick="closeMM()">Instagram</a>
+    <a href="#access" onclick="closeMM()"><span data-lang="ja">アクセス</span><span data-lang="en">Access</span><span data-lang="zh">交通</span><span data-lang="ko">오시는 길</span></a>
+    <a href="#recruit" onclick="closeMM()"><span data-lang="ja">求人</span><span data-lang="en">Jobs</span><span data-lang="zh">招聘</span><span data-lang="ko">채용</span></a>
+    <a href="#reserve" class="btn-amber" style="letter-spacing:.15em;"><span data-lang="ja">予約する</span><span data-lang="en">Reserve</span><span data-lang="zh">予約する</span><span data-lang="ko">예약하기</span></a>
+  </div>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="dust" id="dustContainer"></div>
+
+    <!-- Moon SVG はロゴwrap内へ移動済み -->
+    <svg style="display:none" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <!-- 月本体のグラデーション -->
+        <radialGradient id="moonGrad" cx="42%" cy="38%" r="58%">
+          <stop offset="0%"   stop-color="#f0dfa0" stop-opacity="1"/>
+          <stop offset="35%"  stop-color="#c8922a" stop-opacity="0.85"/>
+          <stop offset="70%"  stop-color="#7a5010" stop-opacity="0.6"/>
+          <stop offset="100%" stop-color="#2a1a06" stop-opacity="0.3"/>
+        </radialGradient>
+        <!-- 外側のぼんやりした光輪 -->
+        <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+          <stop offset="60%"  stop-color="#c8922a" stop-opacity="0"/>
+          <stop offset="85%"  stop-color="#c8922a" stop-opacity="0.08"/>
+          <stop offset="100%" stop-color="#c8922a" stop-opacity="0"/>
+        </radialGradient>
+        <!-- クレーター用フィルタ -->
+        <filter id="craterBlur">
+          <feGaussianBlur stdDeviation="1.2"/>
+        </filter>
+        <filter id="moonShadow">
+          <feGaussianBlur stdDeviation="6"/>
+        </filter>
+      </defs>
+
+      <!-- 外光輪 -->
+      <circle cx="200" cy="200" r="195" fill="url(#moonGlow)"/>
+
+      <!-- 月本体のシャドウ（立体感） -->
+      <circle cx="204" cy="204" r="168" fill="#1a0d00" opacity="0.4" filter="url(#moonShadow)"/>
+
+      <!-- 月本体 -->
+      <circle cx="200" cy="200" r="168" fill="url(#moonGrad)"/>
+
+      <!-- 月の縁のリム光 -->
+      <circle cx="200" cy="200" r="168" fill="none" stroke="#f0dfa0" stroke-width="1.5" opacity="0.35"/>
+
+      <!-- クレーター群（薄く） -->
+      <g opacity="0.22" filter="url(#craterBlur)">
+        <circle cx="155" cy="165" r="18" fill="none" stroke="#5a3800" stroke-width="4"/>
+        <circle cx="158" cy="167" r="8"  fill="#3d2600" opacity="0.6"/>
+
+        <circle cx="240" cy="145" r="11" fill="none" stroke="#5a3800" stroke-width="3"/>
+        <circle cx="241" cy="146" r="5"  fill="#3d2600" opacity="0.5"/>
+
+        <circle cx="215" cy="230" r="22" fill="none" stroke="#5a3800" stroke-width="5"/>
+        <circle cx="217" cy="232" r="10" fill="#3d2600" opacity="0.55"/>
+
+        <circle cx="170" cy="250" r="9"  fill="none" stroke="#5a3800" stroke-width="2.5"/>
+
+        <circle cx="280" cy="210" r="14" fill="none" stroke="#5a3800" stroke-width="3"/>
+        <circle cx="281" cy="211" r="6"  fill="#3d2600" opacity="0.45"/>
+
+        <circle cx="130" cy="225" r="7"  fill="none" stroke="#5a3800" stroke-width="2"/>
+
+        <circle cx="260" cy="270" r="10" fill="none" stroke="#5a3800" stroke-width="2.5"/>
+      </g>
+
+      <!-- 月の海（暗い模様） -->
+      <g opacity="0.13">
+        <ellipse cx="175" cy="190" rx="38" ry="28" fill="#2a1400" transform="rotate(-15 175 190)"/>
+        <ellipse cx="240" cy="220" rx="28" ry="20" fill="#2a1400" transform="rotate(10 240 220)"/>
+        <ellipse cx="200" cy="155" rx="22" ry="14" fill="#2a1400" transform="rotate(-5 200 155)"/>
+      </g>
+
+      <!-- ハイライト（光の当たる部分） -->
+      <ellipse cx="158" cy="148" rx="52" ry="42" fill="white" opacity="0.09" transform="rotate(-20 158 148)"/>
+    </svg>
+
+    <!-- shisha.jpg 背景 -->
+    <div class="hero-shisha-bg">
+      <img src="shisha.jpg" alt="">
+    </div>
+
+    <div class="hero-content">
+      <!-- SHISHA BAR ラベル（ロゴ上） -->
+      <div class="hero-shisha-label">
+        <span class="hero-shisha-label-en">Shisha Bar</span>
+        <span class="hero-shisha-label-ja">
+          <span data-lang="ja">水煙＋和の空間</span>
+          <span data-lang="en">A Space of Drifting Smoke</span>
+          <span data-lang="zh">水烟袅袅的和风空间</span>
+          <span data-lang="ko">물연기 흐르는 화풍 공간</span>
+        </span>
+        <div class="hero-shisha-label-line">☽</div>
+        <p class="hero-main-title"><ruby>花<rt>— か</rt></ruby><ruby>月<rt>ぐ</rt></ruby><ruby>夜<rt>や —</rt></ruby></p>
+      </div>
+
+      <div class="hero-logo">
+        <!-- 月：ロゴと同心円に -->
+        <svg class="hero-enso" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="moonGrad" cx="40%" cy="35%" r="60%">
+              <stop offset="0%"   stop-color="#f5e8b0"/>
+              <stop offset="30%"  stop-color="#d4a030"/>
+              <stop offset="65%"  stop-color="#7a4e10"/>
+              <stop offset="100%" stop-color="#1e0e02"/>
+            </radialGradient>
+            <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="55%"  stop-color="#c8922a" stop-opacity="0"/>
+              <stop offset="82%"  stop-color="#c8922a" stop-opacity="0.18"/>
+              <stop offset="100%" stop-color="#c8922a" stop-opacity="0"/>
+            </radialGradient>
+            <filter id="cf" x="-20%" y="-20%" width="140%" height="140%">
+              <feGaussianBlur stdDeviation="2"/>
+            </filter>
+            <!-- 月の円内にクリップ -->
+            <clipPath id="moonClip">
+              <circle cx="200" cy="200" r="170"/>
+            </clipPath>
+          </defs>
+
+          <!-- 外光輪 -->
+          <circle cx="200" cy="200" r="196" fill="url(#moonGlow)"/>
+
+          <!-- 月本体 -->
+          <circle cx="200" cy="200" r="170" fill="url(#moonGrad)"/>
+
+          <!-- 月の海・クレーター・ハイライトをすべて月円内にクリップ -->
+          <g clip-path="url(#moonClip)">
+            <!-- 月の海（Mare）暗い斑紋 -->
+            <ellipse cx="168" cy="185" rx="42" ry="32" fill="#3a1e04" opacity="0.55" transform="rotate(-20 168 185)"/>
+            <ellipse cx="245" cy="215" rx="30" ry="22" fill="#2e1803" opacity="0.5"  transform="rotate(15 245 215)"/>
+            <ellipse cx="200" cy="148" rx="24" ry="16" fill="#3a1e04" opacity="0.45" transform="rotate(-8 200 148)"/>
+            <ellipse cx="145" cy="240" rx="20" ry="14" fill="#2e1803" opacity="0.4"  transform="rotate(-30 145 240)"/>
+            <ellipse cx="265" cy="165" rx="16" ry="12" fill="#3a1e04" opacity="0.38" transform="rotate(20 265 165)"/>
+
+            <!-- クレーター -->
+            <g filter="url(#cf)">
+              <circle cx="155" cy="168" r="22" fill="#1a0900" opacity="0.75"/>
+              <circle cx="155" cy="168" r="22" fill="none" stroke="#c8922a" stroke-width="3" opacity="0.4"/>
+              <circle cx="151" cy="164" r="9"  fill="#f0d080" opacity="0.18"/>
+
+              <circle cx="218" cy="232" r="26" fill="#1a0900" opacity="0.7"/>
+              <circle cx="218" cy="232" r="26" fill="none" stroke="#b07820" stroke-width="3.5" opacity="0.38"/>
+              <circle cx="213" cy="227" r="11" fill="#f0d080" opacity="0.16"/>
+
+              <circle cx="248" cy="150" r="14" fill="#1a0900" opacity="0.65"/>
+              <circle cx="248" cy="150" r="14" fill="none" stroke="#a06818" stroke-width="2.5" opacity="0.35"/>
+              <circle cx="245" cy="147" r="5"  fill="#f0d080" opacity="0.15"/>
+
+              <circle cx="178" cy="255" r="11" fill="#1a0900" opacity="0.6"/>
+              <circle cx="178" cy="255" r="11" fill="none" stroke="#a06818" stroke-width="2" opacity="0.3"/>
+
+              <circle cx="285" cy="210" r="16" fill="#1a0900" opacity="0.62"/>
+              <circle cx="285" cy="210" r="16" fill="none" stroke="#b07820" stroke-width="2.5" opacity="0.32"/>
+              <circle cx="281" cy="206" r="6"  fill="#f0d080" opacity="0.13"/>
+
+              <circle cx="130" cy="220" r="9"  fill="#1a0900" opacity="0.55"/>
+              <circle cx="130" cy="220" r="9"  fill="none" stroke="#906010" stroke-width="2" opacity="0.28"/>
+
+              <circle cx="262" cy="270" r="12" fill="#1a0900" opacity="0.58"/>
+              <circle cx="262" cy="270" r="12" fill="none" stroke="#a06818" stroke-width="2" opacity="0.3"/>
+
+              <circle cx="308" cy="255" r="8"  fill="#1a0900" opacity="0.5"/>
+              <circle cx="195" cy="300" r="7"  fill="#1a0900" opacity="0.48"/>
+            </g>
+
+            <!-- ハイライト（光側） -->
+            <ellipse cx="152" cy="142" rx="58" ry="46" fill="white" opacity="0.1" transform="rotate(-22 152 142)"/>
+          </g>
+        </svg>
+        <img src="logo.png" alt="花月夜 KAGUYA">
+      </div>
+      <div class="hero-brush"></div>
+      <p class="hero-copy">
+        <span data-lang="ja">煙が漂う隠れ家。<br>月明かりの下で、特別な時間を。</span>
+        <span data-lang="en">A hidden retreat in the Japanese spirit.<br>Where smoke drifts softly beneath the moonlight.</span>
+        <span data-lang="zh">烟雾袅袅，和风隐秘空间。<br>月光之下，尽享特别时光。</span>
+        <span data-lang="ko">연기가 흐르는 일본식 은신처.<br>달빛 아래 특별한 시간을 즐기세요.</span>
+      </p>
+      <div class="hero-btns">
+        <a href="#reserve" class="btn-amber">
+          <span data-lang="ja">ご予約・お問い合わせ</span>
+          <span data-lang="en">Reservation & Contact</span>
+          <span data-lang="zh">预约 · 咨询</span>
+          <span data-lang="ko">예약 · 문의</span>
+        </a>
+        <a href="#menu" class="btn-waku">
+          <span data-lang="ja">メニューを見る</span>
+          <span data-lang="en">View Menu</span>
+          <span data-lang="zh">查看菜单</span>
+          <span data-lang="ko">메뉴 보기</span>
+        </a>
+      </div>
+
+    </div>
+    <div class="scroll-down">
+      <div class="scroll-line"></div>
+      <span>SCROLL</span>
+    </div>
+  </section>
+
+  <!-- Ticker Strip -->
+  <div class="concept-strip">
+    <div class="concept-ticker" id="ticker"></div>
+  </div>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about">
+    <div class="sec-inner">
+      <div class="about-grid">
+        <div class="about-visual reveal">
+          <div class="about-frame">
+            <div class="about-dust-container" id="aboutDustContainer"></div>
+            <div class="about-inner-brackets"></div>
+            <img src="logo.png" alt="花月夜 KAGUYA" class="about-logo-large"
+              onerror="this.outerHTML='<svg class=\'about-enso-fallback\' viewBox=\'0 0 200 200\' xmlns=\'http://www.w3.org/2000/svg\'><circle cx=\'100\' cy=\'100\' r=\'88\' fill=\'none\' stroke=\'#c8922a\' stroke-width=\'8\' stroke-dasharray=\'480 80\' stroke-linecap=\'round\' transform=\'rotate(-30 100 100)\'/><text x=\'100\' y=\'92\' text-anchor=\'middle\' font-family=\'serif\' font-size=\'42\' fill=\'#f2e8d4\' letter-spacing=\'4\'>花月夜</text><text x=\'100\' y=\'118\' text-anchor=\'middle\' font-family=\'serif\' font-size=\'14\' fill=\'#c8922a\' letter-spacing=\'6\'>-KAGUYA-</text></svg>'">
+            <div class="about-glow"></div>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <p class="sec-kigo">About</p>
+          <p style="font-family:'Noto Serif JP',serif;font-size:clamp(15px,1.6vw,18px);letter-spacing:.3em;color:var(--amber);opacity:.8;margin:0 0 -4px;">シーシャを愉しむ場所</p>
+          <h2 class="sec-title-ja">花月夜について</h2>
+          <p class="sec-title-en" style="margin-top:14px;">Our Story</p>
+          <div class="washi-line"></div>
+          <p data-lang="ja">「花月夜（かぐや）」とは、花が咲き、月が輝く夜のこと。<br>
+          すすきのの夜景に溶け込む場所に、シーシャを愉しむ静謐な空間を設けました。</p>
+          <p data-lang="ja">水煙の香りと共に流れる、ゆったりとした時間。<br>
+          日常の喧騒を忘れ、大人だけが知る特別なひとときをお届けします。</p>
+
+          <p data-lang="en">"KAGUYA" — a night when flowers bloom and the moon shines bright.<br>
+          Nestled in the nightscape of Susukino, we've created a serene space to enjoy shisha.</p>
+          <p data-lang="en">Time flows gently here, guided by the soft drift of shisha smoke.<br>
+          Leave the noise of everyday life behind and discover a special moment known only to adults.</p>
+
+          <p data-lang="zh">"花月夜"——繁花盛开、明月高悬的夜晚。<br>
+          我们在薄野的夜景中，打造了一处静谧的享受水烟的空间。</p>
+          <p data-lang="zh">伴随水烟的香气，感受悠然流逝的时光。<br>
+          忘却日常喧嚣，尽享只属于成年人的特别时刻。</p>
+
+          <p data-lang="ko">"花月夜（카구야）"란, 꽃이 피고 달이 빛나는 밤을 의미합니다.<br>
+          스스키노의 야경 속에, 시샤를 즐기는 고요한 공간을 마련했습니다.</p>
+          <p data-lang="ko">시샤 연기의 향기와 함께 흐르는 여유로운 시간.<br>
+          일상의 소음을 잊고, 어른만이 알 수 있는 특별한 한때를 선사합니다.</p>
+
+          <div class="about-specs">
+            <div class="spec-item">
+              <div class="spec-label"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin-right:4px;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+              <div class="spec-val">21:00 – 翌3:00</div>
+            </div>
+            <div class="spec-item">
+              <div class="spec-label"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin-right:4px;"><rect x="2" y="10" width="20" height="12" rx="2"/><path d="M2 10 Q2 4 12 4 Q22 4 22 10"/><line x1="2" y1="16" x2="22" y2="16"/><line x1="12" y1="10" x2="12" y2="16"/></svg></div>
+              <div class="spec-val"><span data-lang="ja">シーシャバー</span><span data-lang="en">Shisha Bar</span><span data-lang="zh">水烟吧</span><span data-lang="ko">시샤바</span></div>
+            </div>
+            <div class="spec-item">
+              <div class="spec-label"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin-right:4px;"><path d="M8 22h8"/><path d="M12 11v11"/><path d="M5 3h14l-4 8H9L5 3z"/></svg></div>
+              <div class="spec-val"><span data-lang="ja">飲み放題あり</span><span data-lang="en">All-you-can-drink</span><span data-lang="zh">畅饮套餐</span><span data-lang="ko">무제한 음료</span></div>
+            </div>
+            <div class="spec-item">
+              <div class="spec-label"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg></div>
+              <div class="spec-val"><span data-lang="ja">すすきの</span><span data-lang="en">Susukino</span><span data-lang="zh">薄野</span><span data-lang="ko">스스키노</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint"><div class="scroll-line"></div><span>SCROLL</span></div>
+  </section>
+
+  <!-- ========== SEATS ========== -->
+  <section id="seats" style="padding:0; overflow:hidden;">
+    <div style="display:grid; grid-template-columns:1fr 1fr; min-height:480px; position:relative;">
+
+      <!-- 左：room1.png -->
+      <div style="position:relative; overflow:hidden;">
+        <img src="room1.png" alt="座席" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center;">
+        <div style="position:absolute;inset:0;background:linear-gradient(to right, rgba(16,14,11,0.45) 0%, rgba(16,14,11,0.1) 100%);"></div>
+      </div>
+
+      <!-- 右：room2.png -->
+      <div style="position:relative; overflow:hidden;">
+        <img src="room2.png" alt="座席" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center;">
+        <div style="position:absolute;inset:0;background:linear-gradient(to left, rgba(16,14,11,0.45) 0%, rgba(16,14,11,0.1) 100%);"></div>
+      </div>
+
+      <!-- オーバーレイテキスト（中央） -->
+      <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;pointer-events:none;">
+        <p style="font-family:'Shippori Mincho',serif;font-size:clamp(11px,1.4vw,15px);letter-spacing:.5em;color:var(--amber);text-transform:uppercase;opacity:.9;">Seating</p>
+        <h2 style="font-family:'Shippori Mincho',serif;font-size:clamp(26px,4vw,52px);color:var(--cream);letter-spacing:.3em;font-weight:700;line-height:1.2;text-shadow:0 2px 24px rgba(0,0,0,.7);">和モダン＋隠れ家</h2>
+        <div style="width:40px;height:1px;background:var(--amber);opacity:.7;"></div>
+        <p style="font-family:'Shippori Mincho',serif;font-size:clamp(13px,1.6vw,18px);color:var(--cream);letter-spacing:.25em;opacity:.85;text-shadow:0 1px 12px rgba(0,0,0,.8);">上質な大人の夜に。カップルでのご利用も。</p>
+        <!--<p style="font-family:'Shippori Mincho',serif;font-size:clamp(11px,1.2vw,14px);color:var(--amber);letter-spacing:.5em;opacity:.8;margin-top:4px;">— 隠れ家 —</p>-->
+        <a href="https://www.instagram.com/shisha_kaguya_tsukinosu" target="_blank" rel="noopener" style="font-family:'Shippori Mincho',serif;font-size:clamp(15px,1.8vw,22px);color:var(--amber);letter-spacing:.25em;opacity:1;margin-top:20px;text-decoration:none;border-bottom:2px solid rgba(200,146,42,0.6);padding-bottom:4px;pointer-events:auto;text-shadow:0 0 16px rgba(200,146,42,0.5);font-weight:700;">→ 完全個室のご予約はこちら</a>
+      </div>
+
+    </div>
+    <div class="scroll-hint" style="position:absolute;bottom:16px;left:50%;transform:translateX(-50%);padding:0;"><div class="scroll-line"></div><span>SCROLL</span></div>
+  </section>
+
+  <!-- ========== MENU ========== -->
+  <section id="menu">
+    <div class="sec-inner">
+      <div class="reveal">
+        <p class="sec-kigo">Menu</p>
+        <h2 class="sec-title-ja">メニュー</h2>
+        <div class="washi-line"></div>
+      </div>
+      <div class="menu-tabs reveal">
+        <button class="menu-tab active" onclick="switchTab('shisha',this)"><span data-lang="ja">シーシャ</span><span data-lang="en">Shisha</span><span data-lang="zh">水烟</span><span data-lang="ko">시샤</span></button>
+        <button class="menu-tab" onclick="switchTab('food',this)"><span data-lang="ja">フード</span><span data-lang="en">Food</span><span data-lang="zh">小食</span><span data-lang="ko">푸드</span></button>
+        <button class="menu-tab" onclick="switchTab('drink',this)"><span data-lang="ja">ドリンク</span><span data-lang="en">Drinks</span><span data-lang="zh">饮品</span><span data-lang="ko">드링크</span></button>
+      </div>
+
+      <div class="menu-panel active" id="tab-shisha">
+        <div class="menu-card"><!--<div class="menu-card-num">一</div>-->
+          <div class="menu-card-img"><img src="standard.jpg" alt="スタンダード" style="object-position: center bottom;"></div>
+          <div class="menu-card-name"><span data-lang="ja">スタンダード</span><span data-lang="en">Standard</span><span data-lang="zh">标准</span><span data-lang="ko">스탠다드</span></div>
+          <div class="menu-card-ruby">Single Bowl</div>
+          <div class="menu-card-desc"><span data-lang="ja">定番フレーバーから1種。初めての方にも安心してお楽しみいただけます。</span><span data-lang="en">Classic flavors, single bowl. Perfect for first-timers.</span><span data-lang="zh">经典风味，单碗，适合初次体验。</span><span data-lang="ko">클래식 플레이버 싱글 볼. 처음 방문하시는 분께 추천.</span></div>
+          <div class="menu-card-price">¥1,500<small> 〜</small></div></div>
+
+        <div class="menu-card"><!--<div class="menu-card-num">二</div>-->
+          <div class="menu-card-img"><img src="yuzumix_clean.png" alt="ミックス"></div>
+          <div class="menu-card-name"><span data-lang="ja">ミックス</span><span data-lang="en">Custom Mix</span><span data-lang="zh">混合</span><span data-lang="ko">믹스</span></div>
+          <div class="menu-card-ruby">Blend Your Flavor</div>
+          <div class="menu-card-desc"><span data-lang="ja">好みのフレーバーを組み合わせるオリジナルブレンド。<br>※イメージは「グレープフルーツ×ゆず×ミント」</span><span data-lang="en">Mix your favorite flavors for a custom experience.</span><span data-lang="zh">自由搭配风味，专属混合体验。</span><span data-lang="ko">원하는 플레이버를 조합한 커스텀 믹스.</span></div>
+          <div class="menu-card-price">¥2,000<small> 〜</small></div></div>
+
+        <div class="menu-card"><!--<div class="menu-card-num">三</div>-->
+          <div class="menu-card-img"><img src="chocoorange.png" alt="プレミアム" style="object-position: center top;"></div>
+          <div class="menu-card-name"><span data-lang="ja">プレミアム</span><span data-lang="en">Premium</span><span data-lang="zh">精品</span><span data-lang="ko">프리미엄</span></div>
+          <div class="menu-card-ruby">Imported Flavors</div>
+          <div class="menu-card-desc"><span data-lang="ja">高品質輸入フレーバーを使用した深みのある一品。<br>※イメージは「チョコレート×オレンジ」</span><span data-lang="en">Premium imported flavors for a richer aroma.</span><span data-lang="zh">使用高品质进口风味，香气醇厚。</span><span data-lang="ko">고품질 수입 플레이버로 더욱 풍부한 향.</span></div>
+          <div class="menu-card-price">¥2,500<small> 〜</small></div></div>
+
+
+        <div class="menu-card"><!--<div class="menu-card-num"></div>-->
+          <div class="menu-card-name"><span data-lang="ja">追加ボウル</span><span data-lang="en">Add-on Bowl</span><span data-lang="zh">续碗</span><span data-lang="ko">추가 볼</span></div>
+          <div class="menu-card-ruby">Second Serving</div>
+          <div class="menu-card-desc"><span data-lang="ja">2本目以降のご注文。夜長をゆったりお楽しみください。</span><span data-lang="en">Keep the session going with another bowl.</span><span data-lang="zh">续碗服务，延长体验时间。</span><span data-lang="ko">추가 볼로 더 오래 즐기세요.</span></div>
+          <div class="menu-card-price">+¥1,200<small> 〜</small></div></div>
+
+        <div class="menu-card"><!--<div class="menu-card-num"></div>-->
+          <div class="menu-card-name">Ice Hose</div>
+          <div class="menu-card-ruby">Cool Smoke Option</div>
+          <div class="menu-card-desc"><span data-lang="ja">冷却されたホースで、よりまろやかな吸い心地に。</span><span data-lang="en">Chilled hose for a smoother, cooler draw.</span><span data-lang="zh">冰镇烟管，烟雾更柔和。</span><span data-lang="ko">아이스 호스로 더 부드러운 흡입감.</span></div>
+          <div class="menu-card-price">+¥500</div></div>
+      </div>
+
+      <div class="menu-panel" id="tab-drink">
+        <div class="menu-card"><!--<div class="menu-card-num">二</div>-->
+          <div class="menu-card-img"><img src="lists.jpg" alt="アルコール"></div>
+          <div class="menu-card-name"><span data-lang="ja">アルコール</span><span data-lang="en">Alcohol</span><span data-lang="zh">酒类</span><span data-lang="ko">알코올</span></div>
+          <div class="menu-card-ruby">Beer · Highball · Cocktail</div>
+          <div class="menu-card-desc"><span data-lang="ja">ビール・ハイボール・カクテル各種</span><span data-lang="en">Beer, highball, cocktails</span><span data-lang="zh">啤酒、威士忌苏打、鸡尾酒</span><span data-lang="ko">맥주, 하이볼, 칵테일 각종</span></div>
+          <div class="menu-card-price">¥600<small> 〜</small></div></div>
+        <div class="menu-card"><!--<div class="menu-card-num"></div>-->
+          <div class="menu-card-img"><img src="cloud.png" alt="天雲ソーダ"></div>
+          <div class="menu-card-name"><span data-lang="ja">天雲ソーダ</span><span data-lang="en">Amagumo Soda</span><span data-lang="zh">天云苏打</span><span data-lang="ko">아마구모 소다</span></div>
+          <div class="menu-card-ruby">Cotton Candy Soda</div>
+          <div class="menu-card-desc"><span data-lang="ja">シュワっと爽やかなソーダとふわっと甘いわたあめの組み合わせ。</span><span data-lang="en">Refreshing fizz meets fluffy sweet cotton candy.</span><span data-lang="zh">清爽苏打与蓬松棉花糖的絶妙组合。</span><span data-lang="ko">청량한 소다와 포슬포슬한 솜사탕의 조합.</span></div>
+          <div class="menu-card-price">¥1,100</div></div>
+        <div class="menu-card"><!--<div class="menu-card-num"></div>-->
+          <div class="menu-card-img"><img src="float.png" alt="ソーダフロート" style="object-fit:cover; object-position:center top; transform:scale(1.15) translateY(-18%); transform-origin:top center;"></div>
+          <div class="menu-card-name"><span data-lang="ja">ソーダフロート</span><span data-lang="en">Soda Float</span><span data-lang="zh">苏打浮冰</span><span data-lang="ko">소다 플로트</span></div>
+          <div class="menu-card-ruby">Soda float</div>
+          <div class="menu-card-desc"><span data-lang="ja">甘いアイスはアルコールにも相性◎（メロン・コーラ）</span><span data-lang="en">Sweet ice cream pairs perfectly with soda or alcohol. (Melon / Cola)</span><span data-lang="zh">甜冰淇淋与苏打或酒精饮料完美搭配。（哈密瓜·可乐）</span><span data-lang="ko">달콤한 아이스크림은 알코올과도 잘 어울려요. （멜론·콜라）</span></div>
+          <div class="menu-card-price"><span data-lang="ja">ノンアルコール ¥1,300<br>アルコール ¥1,500</span><span data-lang="en">Non-Alc ¥1,300<br>Alc ¥1,500</span><span data-lang="zh">无酒精 ¥1,300<br>含酒精 ¥1,500</span><span data-lang="ko">논알코올 ¥1,300<br>알코올 ¥1,500</span></div></div>
+        <div class="menu-card"><!--<div class="menu-card-num">一</div>-->
+          <div class="menu-card-name"><span data-lang="ja">ソフトドリンク</span><span data-lang="en">Soft Drinks</span><span data-lang="zh">软饮料</span><span data-lang="ko">소프트드링크</span></div>
+          <div class="menu-card-ruby">Non-Alcoholic</div>
+          <div class="menu-card-desc"><span data-lang="ja">コーラ・ジンジャーエール・各種ジュース</span><span data-lang="en">Cola, ginger ale, various juices</span><span data-lang="zh">可乐、姜汁汽水、各类果汁</span><span data-lang="ko">콜라, 진저에일, 각종 주스</span></div>
+          <div class="menu-card-price">¥500<small> 〜</small></div></div>
+        <div class="menu-card"><!--<div class="menu-card-num">三</div>-->
+          <div class="menu-card-name"><span data-lang="ja">フルーツティー</span><span data-lang="en">Fruit Tea</span><span data-lang="zh">水果茶</span><span data-lang="ko">후루츠티</span></div>
+          <div class="menu-card-ruby">House Specialty</div>
+          <div class="menu-card-desc"><span data-lang="ja">シーシャに合うオリジナルブレンドのフルーツティー。</span><span data-lang="en">Original fruit tea crafted to complement shisha.</span><span data-lang="zh">专为水烟调配的特色水果茶。</span><span data-lang="ko">시샤에 어울리는 오리지널 과일차.</span></div>
+          <div class="menu-card-price">¥700</div></div>
+      </div>
+
+      <div class="menu-panel" id="tab-food">
+        <div class="menu-card"><!--<div class="menu-card-num">一</div>-->
+          <div class="menu-card-img"><img src="Grilledsandwich.jpg" alt="ハムとチーズのホットサンド"></div>
+          <div class="menu-card-name"><span data-lang="ja">ハムとチーズのホットサンド</span><span data-lang="en">Ham &amp; Cheese Hot Sand</span><span data-lang="zh">火腿芝士热三明治</span><span data-lang="ko">햄 앤 치즈 핫샌드</span></div>
+          <div class="menu-card-ruby">Ham &amp; Cheese Grilled Sandwich</div>
+          <div class="menu-card-desc"><span data-lang="ja">外はサクッと、中はとろっと。</span><span data-lang="en">Crispy outside, melty inside.</span><span data-lang="zh">外脆内融，香气四溢。</span><span data-lang="ko">겉은 바삭, 속은 촉촉.</span></div>
+          <div class="menu-card-price">¥1,200</div></div>
+        <div class="menu-card"><!--<div class="menu-card-num">二</div>-->
+          <div class="menu-card-img"><img src="pocorn2.jpg" alt="ポップコーン"></div>
+          <div class="menu-card-name"><span data-lang="ja">ポップコーン</span><span data-lang="en">Popcorn</span><span data-lang="zh">爆米花</span><span data-lang="ko">팝콘</span></div>
+          <div class="menu-card-ruby">Light Snack</div>
+          <div class="menu-card-desc"><span data-lang="ja">軽くつまめて、手が止まらない。</span><span data-lang="en">Light and addictive — you can't stop at one.</span><span data-lang="zh">轻盈小食，停不下来。</span><span data-lang="ko">가볍게 집어먹다 보면 손이 멈추지 않는.</span></div>
+          <div class="menu-card-price">¥880</div></div>
+        <div class="menu-card"><!--<div class="menu-card-num">三</div>-->
+          <div class="menu-card-img"><img src="potato2.jpg" alt="フレンチフライ" style="object-position: center center;"></div>
+          <div class="menu-card-name"><span data-lang="ja">フレンチフライ</span><span data-lang="en">French Fries</span><span data-lang="zh">薯条</span><span data-lang="ko">프렌치프라이</span></div>
+          <div class="menu-card-ruby">Air-fried Potato</div>
+          <div class="menu-card-desc"><span data-lang="ja">ノンフライヤーで仕上げた、軽い食感のポテト。</span><span data-lang="en">Air-fried for a light, guilt-free crunch.</span><span data-lang="zh">气炸锅制作，口感轻盈不油腻。</span><span data-lang="ko">에어프라이어로 완성한 가벼운 식감의 포테이토.</span></div>
+          <div class="menu-card-price">¥980</div></div>
+        <div class="menu-card"><!--<div class="menu-card-num">四</div>-->
+          <div class="menu-card-img" style="background:#1a1612;"><img src="fruit2.jpg" alt="フルーツボウル"></div>
+          <div class="menu-card-name"><span data-lang="ja">フルーツボウル</span><span data-lang="en">Fruit Bowl</span><span data-lang="zh">水果碗</span><span data-lang="ko">후루츠 볼</span></div>
+          <div class="menu-card-ruby">Fresh Fruit Vessel</div>
+          <div class="menu-card-desc"><span data-lang="ja">生のフルーツをボウルに。見た目も華やかな特別仕様。</span><span data-lang="en">Fresh fruit as the bowl — stunning and Instagram-worthy.</span><span data-lang="zh">新鲜水果为碗，颜值超高。</span><span data-lang="ko">신선한 과일을 볼로 사용한 인기 메뉴.</span></div>
+          <div class="menu-card-price">¥3,000<small> 〜</small></div></div>
+        <div class="menu-card"><!--<div class="menu-card-num">五</div>-->
+          <div class="menu-card-img"><img src="snacks.jpg" alt="おつまみセット"></div>
+          <div class="menu-card-name"><span data-lang="ja">おつまみセット</span><span data-lang="en">Snack Set</span><span data-lang="zh">小吃套餐</span><span data-lang="ko">안주 세트</span></div>
+          <div class="menu-card-ruby">Nuts · Dried Fruit · Chocolate</div>
+          <div class="menu-card-desc"><span data-lang="ja">ナッツ・ドライフルーツ・チョコレートの盛り合わせ。</span><span data-lang="en">Assorted nuts, dried fruits, and chocolates.</span><span data-lang="zh">坚果、果干、巧克力拼盘。</span><span data-lang="ko">견과류, 말린 과일, 초콜릿 모둠.</span></div>
+          <div class="menu-card-price">¥600</div></div>
+        <div class="menu-card"><!--<div class="menu-card-num">六</div>-->
+          <div class="menu-card-img" style="background:#1a1612;"><img src="dolce.jpg" alt="日替わりドルチェ" style="object-fit: cover; object-position: center center;"></div>
+          <div class="menu-card-name"><span data-lang="ja">日替わりドルチェ</span><span data-lang="en">Daily Sweets</span><span data-lang="zh">每日甜点</span><span data-lang="ko">매일 디저트</span></div>
+          <div class="menu-card-ruby">Dessert of the Day</div>
+          <div class="menu-card-desc"><span data-lang="ja">毎日変わるスイーツ。甘いひとときを添えて。</span><span data-lang="en">Daily dessert to complete your session sweetly.</span><span data-lang="zh">每日更换甜点，为您的体验增添甜蜜。</span><span data-lang="ko">매일 바뀌는 디저트로 달콤한 마무리를.</span></div>
+          <div class="menu-card-price">¥500<small> 〜</small></div></div>
+      </div>
+
+      <div class="menu-note reveal">
+        <span data-lang="ja">※ メニュー・価格は予告なく変更になる場合がございます。<br>※ シーシャは20歳以上の方のみご利用いただけます。年齢確認を行う場合がございます。</span>
+        <span data-lang="en">※ Menu and prices are subject to change without notice.<br>※ Shisha is for guests 20 and over. ID may be required.</span>
+        <span data-lang="zh">※ 菜单及价格如有变动恕不另行通知。<br>※ 水烟仅限20岁以上人士，可能需要年龄验证。</span>
+        <span data-lang="ko">※ 메뉴 및 가격은 예고 없이 변경될 수 있습니다.<br>※ 시샤는 20세 이상만 이용 가능합니다. 신분증 확인이 있을 수 있습니다.</span>
+      </div>
+    </div>
+    <div class="scroll-hint"><div class="scroll-line"></div><span>SCROLL</span></div>
+  </section>
+
+
+  <!-- ========== INSTAGRAM ========== -->
+  <section id="instagram">
+    <div class="sec-inner">
+      <div class="reveal" style="margin-bottom:40px;">
+        <p class="sec-kigo">Instagram</p>
+        <h2 class="sec-title-ja">ギャラリー</h2>
+        <p class="sec-title-en"><a href="https://www.instagram.com/shisha_kaguya_susukino" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">@shisha_kaguya_susukino</a></p>
+        <div class="washi-line"></div>
+      </div>
+      <div class="reveal" style="max-width:960px;margin:0 auto;width:100%;">
+        <behold-widget feed-id="FaEgH2poOFi61HLlDxZe"></behold-widget>
+        <script>
+          (() => {
+            const d=document,s=d.createElement("script");s.type="module";
+            s.src="https://w.behold.so/widget.js";d.head.append(s);
+          })();
+        </script>
+      </div>
+      <div class="ig-follow-wrap reveal" style="margin-top:28px;">
+        <a href="https://www.instagram.com/shisha_kaguya_susukino" target="_blank" rel="noopener" class="ig-follow-btn">
+          <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          <span data-lang="ja">Instagramを開く</span>
+          <span data-lang="en">Open Instagram</span>
+          <span data-lang="zh">关注我们的 Instagram</span>
+          <span data-lang="ko">Instagram 팔로우하기</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NEWS ========== -->
+  <section id="news" style="padding:60px 24px;">
+    <div class="sec-inner">
+      <div class="reveal">
+        <p class="sec-kigo">News</p>
+        <h2 class="sec-title-ja">最新情報</h2>
+        <p class="sec-title-en">Latest Updates</p>
+        <div class="washi-line"></div>
+      </div>
+      <ul class="news-list reveal">
+        <li class="news-item">
+          <span class="news-date">2026.06</span>
+          <span class="news-tag">NEW</span>
+          <span class="news-title"><span data-lang="ja">6月限定フレーバー「夏みかんミント」入荷しました。</span><span data-lang="en">New flavor "Summer Citrus Mint" now available.</span><span data-lang="zh">新风味"夏橘薄荷"已到货。</span><span data-lang="ko">새 플레이버 "여름 귤 민트" 입고.</span></span>
+        </li>
+        <li class="news-item">
+          <span class="news-date">2026.05</span>
+          <span class="news-tag">INFO</span>
+          <span class="news-title"><span data-lang="ja">Instagram キャンペーン実施中。フォロー＆投稿でドリンク1杯プレゼント。</span><span data-lang="en">Instagram campaign: Follow & post for a free drink!</span><span data-lang="zh">Instagram活动进行中！关注并发帖获赠饮品。</span><span data-lang="ko">Instagram 캠페인 중. 팔로우 &amp; 게시물 작성 시 음료 1잔 증정.</span></span>
+        </li>
+        <li class="news-item">
+          <span class="news-date">2026.04</span>
+          <span class="news-tag">INFO</span>
+          <span class="news-title"><span data-lang="ja">スタッフ募集中。詳しくは採用ページをご覧ください。</span><span data-lang="en">Now hiring! See our careers page for details.</span><span data-lang="zh">招募员工中！详见招聘页面。</span><span data-lang="ko">스태프 모집 중. 채용 페이지를 확인하세요.</span></span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ========== ACCESS ========== -->
+  <section id="access">
+    <div class="sec-inner">
+      <div class="reveal" style="margin-bottom:48px;">
+        <p class="sec-kigo">Access</p>
+        <h2 class="sec-title-ja">アクセス</h2>
+        <p class="sec-title-en">Location & Hours</p>
+        <div class="washi-line"></div>
+      </div>
+      <div class="access-grid">
+        <div class="reveal">
+          <ul class="access-list">
+            <li class="access-row">
+              <span class="access-th"><span data-lang="ja">住所</span><span data-lang="en">Address</span><span data-lang="zh">地址</span><span data-lang="ko">주소</span></span>
+              <span class="access-td"><span data-lang="ja">〒060-0806<br>北海道札幌市中央区<br>南６条西６丁目2−１３<br>第6Gビル 3F</span><span data-lang="en">3F, Dai-6G Bldg., 6-2-13 Minami 6-jo Nishi 6-chome,<br>Chuo-ku, Sapporo, Hokkaido 060-0806</span><span data-lang="zh">〒060-0806<br>北海道札幌市中央区南6条西6丁目2−13<br>第6G大厦 3F</span><span data-lang="ko">〒060-0806<br>홋카이도 삿포로시 츄오구<br>미나미 6조 니시 6초메 2−13<br>다이6G빌딩 3F</span></span>
+            </li>
+            <li class="access-row">
+              <span class="access-th"><span data-lang="ja">最寄り駅</span><span data-lang="en">Station</span><span data-lang="zh">车站</span><span data-lang="ko">역</span></span>
+              <span class="access-td"><span data-lang="ja">地下鉄南北線「すすきの駅」徒歩約10分</span><span data-lang="en">Approx. 10 min walk from Subway Namboku Line "Susukino" Stn.</span><span data-lang="zh">地铁南北线"薄野站"步行约10分钟</span><span data-lang="ko">지하철 남북선 "스스키노역" 도보 약 10분</span></span>
+            </li>
+            <!--<li class="access-row">
+              <span class="access-th"><span data-lang="ja">電話</span><span data-lang="en">Phone</span><span data-lang="zh">电话</span><span data-lang="ko">전화</span></span>
+              <span class="access-td"><a href="tel:0X0-XXXX-XXXX" style="color:var(--amber);">0X0-XXXX-XXXX</a></span>
+            </li>-->
+            <li class="access-row">
+              <span class="access-th"><span data-lang="ja">営業時間</span><span data-lang="en">Hours</span><span data-lang="zh">时间</span><span data-lang="ko">시간</span></span>
+              <span class="access-td">21:00 – 翌3:00</span>
+            </li>
+            <!--<li class="access-row">
+              <span class="access-th"><span data-lang="ja">駐車場</span><span data-lang="en">Parking</span><span data-lang="zh">停车</span><span data-lang="ko">주차</span></span>
+              <span class="access-td"><span data-lang="ja">近隣コインパーキングをご利用ください</span><span data-lang="en">Please use nearby coin parking</span><span data-lang="zh">请使用附近停车场</span><span data-lang="ko">인근 코인 주차장 이용</span></span>
+            </li>-->
+          </ul>
+        </div>
+        <div class="reveal">
+          <a href="https://maps.app.goo.gl/yLrf34VZNLNqNroE7" target="_blank" rel="noopener" class="btn-waku" style="display:inline-block;margin-bottom:14px;">
+            <span data-lang="ja">マップで開く</span>
+            <span data-lang="en">Open in Maps</span>
+            <span data-lang="zh">在地图中打开</span>
+            <span data-lang="ko">지도에서 열기</span>
+          </a>
+          <div class="map-wrap">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2915.438845193008!2d141.3491841!3d43.053237!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5f0b299ac2160529%3A0x4c832a9f2e6ff871!2zU0hJU0hBIOiKseaciOWknCAtIEtBR1VZQSAt!5e0!3m2!1sja!2sjp!4v1782307607282!5m2!1sja!2sjp"
+              allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+              title="SHISHA 花月夜 アクセスマップ">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RECRUIT ========== -->
+  <section id="recruit">
+    <div class="sec-inner">
+      <div class="reveal" style="margin-bottom:48px;">
+        <p class="sec-kigo">Careers</p>
+        <h2 class="sec-title-ja">スタッフ募集</h2>
+        <p class="sec-title-en">Join Our Team</p>
+        <div class="washi-line"></div>
+      </div>
+      <div class="recruit-wrap reveal">
+        <div class="recruit-header">
+          <span class="recruit-header-title"><span data-lang="ja">只今募集中</span><span data-lang="en">Now Hiring</span><span data-lang="zh">现在招募</span><span data-lang="ko">현재 모집 중</span></span>
+          <span class="recruit-now">OPEN POSITION</span>
+        </div>
+        <div class="recruit-body">
+          <div class="recruit-row">
+            <span class="recruit-th"><span data-lang="ja">職種</span><span data-lang="en">Role</span><span data-lang="zh">职种</span><span data-lang="ko">직종</span></span>
+            <span class="recruit-td"><span data-lang="ja">シーシャバースタッフ（ホール・接客）</span><span data-lang="en">Shisha Bar Staff (Floor / Customer Service)</span><span data-lang="zh">水烟吧员工（前厅·接待）</span><span data-lang="ko">시샤바 스태프（홀·접객）</span></span>
+          </div>
+          <div class="recruit-row">
+            <span class="recruit-th"><span data-lang="ja">給与</span><span data-lang="en">Pay</span><span data-lang="zh">薪资</span><span data-lang="ko">급여</span></span>
+            <span class="recruit-td"><span data-lang="ja">時給 <strong style="color:var(--amber);font-size:16px;">¥1,100</strong> 〜 ＋インセンティブあり</span><span data-lang="en"><strong style="color:var(--amber);">¥1,100</strong>/hr and up + incentive bonus</span><span data-lang="zh">时薪 <strong style="color:var(--amber);">¥1,100</strong> 起＋激励奖金</span><span data-lang="ko">시급 <strong style="color:var(--amber);">¥1,100</strong>〜＋인센티브 있음</span></span>
+          </div>
+          <div class="recruit-row">
+            <span class="recruit-th"><span data-lang="ja">応募資格</span><span data-lang="en">Requirements</span><span data-lang="zh">条件</span><span data-lang="ko">자격</span></span>
+            <span class="recruit-td"><span data-lang="ja">20歳以上（学生歓迎）</span><span data-lang="en">Age 20+ (Students welcome)</span><span data-lang="zh">20岁以上（在校生可）</span><span data-lang="ko">20세 이상（학생 가능）</span></span>
+          </div>
+          <div class="recruit-row">
+            <span class="recruit-th"><span data-lang="ja">シフト</span><span data-lang="en">Schedule</span><span data-lang="zh">班次</span><span data-lang="ko">근무</span></span>
+            <span class="recruit-td"><span data-lang="ja">自由シフト制（週2日〜OK）</span><span data-lang="en">Flexible shifts, 2+ days/week</span><span data-lang="zh">自由排班，每周2天起可</span><span data-lang="ko">자유 시프트（주 2일 이상）</span></span>
+          </div>
+          <div class="recruit-row">
+            <span class="recruit-th"><span data-lang="ja">外見・服装</span><span data-lang="en">Appearance</span><span data-lang="zh">外观</span><span data-lang="ko">복장</span></span>
+            <span class="recruit-td"><span data-lang="ja">髪色・服装・ネイル すべて自由！</span><span data-lang="en">Hair color, clothing & nails — all free!</span><span data-lang="zh">发色、服装、美甲均自由！</span><span data-lang="ko">헤어·복장·네일 모두 자유!</span></span>
+          </div>
+          <div class="recruit-row" style="border:none;">
+            <span class="recruit-th"><span data-lang="ja">待遇</span><span data-lang="en">Benefits</span><span data-lang="zh">福利</span><span data-lang="ko">복리</span></span>
+            <span class="recruit-td"><span data-lang="ja">インセンティブ制度・シーシャ体験可・まかない</span><span data-lang="en">Incentives · Staff shisha experience · Staff meals (TBC)</span><span data-lang="zh">激励制度·员工体验水烟·员工餐（待确认）</span><span data-lang="ko">인센티브·시샤 체험 가능·식사（요확인）</span></span>
+          </div>
+          <div class="recruit-cta">
+            <!--<a href="tel:0X0-XXXX-XXXX" class="btn-amber"><span data-lang="ja">📞 電話で応募</span><span data-lang="en">📞 Call to Apply</span><span data-lang="zh">📞 电话应聘</span><span data-lang="ko">📞 전화로 지원</span></a>-->
+            <a href="#reserve" class="btn-waku">応募・お問い合わせ</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RESERVE ========== -->
+  <section id="reserve">
+    <svg class="reserve-bg-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M22 2L11 13" stroke="rgb(200,146,42)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="rgb(200,146,42)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div class="reserve-inner reveal">
+      <p class="sec-kigo">Reservation / Contact</p>
+      <h2 class="sec-title-ja" style="font-size:clamp(22px,4vw,38px);">
+        <span data-lang="ja">ご予約・お問い合わせ</span>
+        <span data-lang="en">Reservation & Contact</span>
+        <span data-lang="zh">预约 · 咨询</span>
+        <span data-lang="ko">예약 · 문의</span>
+      </h2>
+      <form class="reserve-form" action="https://formspree.io/f/xkolrwlp" method="POST" id="reserveForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>お名前<span class="req">*</span></label>
+            <input type="text" name="name" required placeholder="山田 花子">
+          </div>
+          <div class="form-group">
+            <label>電話番号<span class="req">*</span></label>
+            <input type="tel" name="phone" required placeholder="090-0000-0000">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>メールアドレス<span class="req">*</span></label>
+          <input type="email" name="email" required placeholder="example@email.com">
+        </div>
+        <div class="form-group">
+          <label>お問い合わせ内容<span class="req">*</span></label>
+          <select name="inquiry_type" id="inquiryType" required>
+            <option value="" disabled selected>選択してください</option>
+            <option value="ご予約">ご予約</option>
+            <option value="求人">求人</option>
+            <option value="その他">その他</option>
+          </select>
+        </div>
+        <!-- ご予約のみ表示 -->
+        <div id="reserveFields" style="display:none; flex-direction:column; gap:16px;">
+          <div class="form-row">
+            <div class="form-group">
+              <label>ご希望日<span class="req">*</span></label>
+              <input type="date" name="date" id="dateInput">
+            </div>
+            <div class="form-group">
+              <label>ご希望時間<span class="req">*</span></label>
+              <input type="time" name="time" id="timeInput">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>人数<span class="req">*</span></label>
+            <select name="guests" id="guestsInput">
+              <option value="" disabled selected>選択してください</option>
+              <option value="1">1名</option>
+              <option value="2">2名</option>
+              <option value="3">3名</option>
+              <option value="4">4名</option>
+              <option value="5">5名</option>
+              <option value="6以上">6名以上</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>ご要望・アレルギー等</label>
+            <textarea name="message" placeholder="アレルギーやご要望があればご記入ください"></textarea>
+          </div>
+        </div>
+        <!-- 求人・その他のみ表示 -->
+        <div id="freeTextField" class="form-group" style="display:none;">
+          <label>お問い合わせ内容</label>
+          <textarea name="free_message" placeholder="お気軽にご記入ください"></textarea>
+        </div>
+        <button type="submit" class="btn-form">送　信</button>
+      </form>
+      <p class="form-success" id="formSuccess">送信が完了しました。確認のご連絡をお送りいたします。</p>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <img src="logo.png" alt="花月夜" class="footer-logo-img"
+      onerror="this.style.display='none'">
+    <div class="footer-name">花月夜</div>
+    <div class="footer-ruby">SHISHA BAR · KAGUYA · SUSUKINO</div>
+    <ul class="footer-nav">
+      <li><a href="#about"><span data-lang="ja">店舗情報</span><span data-lang="en">About</span><span data-lang="zh">关于</span><span data-lang="ko">소개</span></a></li>
+      <li><a href="#seats"><span data-lang="ja">座席</span><span data-lang="en">Seating</span><span data-lang="zh">座位</span><span data-lang="ko">좌석</span></a></li>
+      <li><a href="#menu"><span data-lang="ja">メニュー</span><span data-lang="en">Menu</span><span data-lang="zh">菜单</span><span data-lang="ko">메뉴</span></a></li>
+      <li><a href="#access"><span data-lang="ja">アクセス</span><span data-lang="en">Access</span><span data-lang="zh">交通</span><span data-lang="ko">오시는 길</span></a></li>
+      <li><a href="#recruit"><span data-lang="ja">求人</span><span data-lang="en">Jobs</span><span data-lang="zh">招聘</span><span data-lang="ko">채용</span></a></li>
+    </ul>
+    <div class="footer-sns">
+      <a href="https://www.instagram.com/shisha_kaguya_susukino" target="_blank" rel="noopener" title="Instagram">
+        <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+      </a>
+    </div>
+    <div class="footer-copy">© 2026 SHISHA 花月夜 -KAGUYA- All Rights Reserved.</div>
+  </footer>
+
+  <!-- Float Buttons -->
+  <div class="float-btns">
+    <!--<a href="https://www.instagram.com/shisha_kaguya_susukino" target="_blank" rel="noopener" class="float-ig">
+      <svg width="13" height="13" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+      Instagram
+    </a>-->
+    <a href="#reserve" class="float-tel">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" style="flex-shrink:0;"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      <span data-lang="ja">予約する</span><span data-lang="en">Reserve</span><span data-lang="zh">预约</span><span data-lang="ko">예약</span>
+    </a>
+  </div>
+
+  <script>
+    /* Language */
+    function setLang(l) {
+      document.documentElement.lang = l;
+      document.querySelectorAll('.lang-btn').forEach((b,i)=>b.classList.toggle('active',['ja','en','zh','ko'][i]===l));
+      localStorage.setItem('kg-lang', l);
+    }
+    const sl = localStorage.getItem('kg-lang'); if(sl) setLang(sl);
+
+    /* Nav scroll */
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', ()=> nav.classList.toggle('scrolled', scrollY > 50), {passive:true});
+
+    /* Mobile menu */
+    document.getElementById('hbBtn').onclick = ()=> document.getElementById('mobileMenu').classList.add('open');
+    document.getElementById('mobileClose').onclick = closeMM;
+    function closeMM(){ document.getElementById('mobileMenu').classList.remove('open'); }
+
+    /* Menu tabs */
+    function switchTab(t, btn) {
+      document.querySelectorAll('.menu-panel').forEach(p=>p.classList.remove('active'));
+      document.querySelectorAll('.menu-tab').forEach(b=>b.classList.remove('active'));
+      document.getElementById('tab-'+t).classList.add('active');
+      btn.classList.add('active');
+    }
+
+    /* Reveal */
+    const ro = new IntersectionObserver((entries)=>{
+      entries.forEach((e,i)=>{ if(e.isIntersecting){ setTimeout(()=>e.target.classList.add('vis'), i*70); ro.unobserve(e.target); } });
+    },{threshold:.1, rootMargin:'0px 0px -50px 0px'});
+    document.querySelectorAll('.reveal').forEach(el=>ro.observe(el));
+
+    /* Ticker */
+    const words = ['花月夜','KAGUYA','シーシャバー','SUSUKINO','SAPPORO','大人の隠れ家'];
+    const ticker = document.getElementById('ticker');
+    const full = [...words,...words].map(w=>`<span>${w}</span>`).join('');
+    ticker.innerHTML = full + full;
+
+    /* Dust particles */
+    const dc = document.getElementById('dustContainer');
+    function mkDust(){
+      const p = document.createElement('div');
+      const r = Math.random();
+      // 3種類：小(amber)・小(white)・大(ambient)
+      if(r < 0.5) {
+        p.className = 'dust-p';
+        const s = Math.random()*8+3;
+        const dur = Math.random()*9+7;
+        p.style.cssText = `left:${Math.random()*100}%;bottom:${Math.random()*20}%;width:${s}px;height:${s}px;--dx:${(Math.random()-.5)*100}px;--op:${Math.random()*0.4+0.3};--sc:${Math.random()*2+1.5};animation-duration:${dur}s;animation-delay:${Math.random()*2}s;`;
+        setTimeout(()=>p.remove(), (dur+2)*1000);
+      } else if(r < 0.8) {
+        p.className = 'dust-p white';
+        const s = Math.random()*6+2;
+        const dur = Math.random()*8+6;
+        p.style.cssText = `left:${Math.random()*100}%;bottom:${Math.random()*15}%;width:${s}px;height:${s}px;--dx:${(Math.random()-.5)*60}px;--op:${Math.random()*0.3+0.2};--sc:${Math.random()*1.5+1};animation-duration:${dur}s;animation-delay:${Math.random()*2}s;`;
+        setTimeout(()=>p.remove(), (dur+2)*1000);
+      } else {
+        p.className = 'dust-p large';
+        const s = Math.random()*30+20;
+        const dur = Math.random()*10+8;
+        p.style.cssText = `left:${Math.random()*100}%;bottom:${Math.random()*10}%;width:${s}px;height:${s}px;--dx:${(Math.random()-.5)*50}px;--op:0.15;--sc:3;animation-duration:${dur}s;animation-delay:${Math.random()*3}s;`;
+        setTimeout(()=>p.remove(), (dur+3)*1000);
+      }
+      dc.appendChild(p);
+    }
+    for(let i=0;i<120;i++) setTimeout(mkDust, i*66);
+    setInterval(mkDust, 100);
+
+    /* About dust particles */
+    const adc = document.getElementById('aboutDustContainer');
+    function mkAboutDust(){
+      const p = document.createElement('div');
+      const r = Math.random();
+      if(r < 0.6) {
+        p.className = 'dust-p';
+        const s = Math.random()*6+2;
+        const dur = Math.random()*8+6;
+        p.style.cssText = `left:${Math.random()*100}%;bottom:${Math.random()*15}%;width:${s}px;height:${s}px;--dx:${(Math.random()-.5)*60}px;--op:${Math.random()*0.35+0.2};--sc:${Math.random()*1.5+1};animation-duration:${dur}s;animation-delay:${Math.random()*1.5}s;`;
+        setTimeout(()=>p.remove(), (dur+2)*1000);
+      } else {
+        p.className = 'dust-p white';
+        const s = Math.random()*5+2;
+        const dur = Math.random()*7+5;
+        p.style.cssText = `left:${Math.random()*100}%;bottom:${Math.random()*10}%;width:${s}px;height:${s}px;--dx:${(Math.random()-.5)*40}px;--op:${Math.random()*0.25+0.15};--sc:${Math.random()*1.2+1};animation-duration:${dur}s;animation-delay:${Math.random()*1.5}s;`;
+        setTimeout(()=>p.remove(), (dur+2)*1000);
+      }
+      adc.appendChild(p);
+    }
+    for(let i=0;i<40;i++) setTimeout(mkAboutDust, i*150);
+    setInterval(mkAboutDust, 300);
+
+    // Reservation form — inquiry type switching
+    const inquiryType = document.getElementById('inquiryType');
+    const reserveFields = document.getElementById('reserveFields');
+    const freeTextField = document.getElementById('freeTextField');
+    const dateInput = document.getElementById('dateInput');
+    const timeInput = document.getElementById('timeInput');
+    const guestsInput = document.getElementById('guestsInput');
+
+    if(inquiryType) {
+      inquiryType.addEventListener('change', function() {
+        const val = this.value;
+        if(val === 'ご予約') {
+          reserveFields.style.display = 'flex';
+          freeTextField.style.display = 'none';
+          dateInput.required = true;
+          timeInput.required = true;
+          guestsInput.required = true;
+        } else if(val === '求人' || val === 'その他') {
+          reserveFields.style.display = 'none';
+          freeTextField.style.display = 'flex';
+          dateInput.required = false;
+          timeInput.required = false;
+          guestsInput.required = false;
+        } else {
+          reserveFields.style.display = 'none';
+          freeTextField.style.display = 'none';
+        }
+      });
+    }
+
+    // Reservation form — submit
+    const reserveForm = document.getElementById('reserveForm');
+    if(reserveForm) {
+      reserveForm.addEventListener('submit', async function(e) {
+        e.preventDefault();
+        const data = new FormData(reserveForm);
+        const res = await fetch(reserveForm.action, {
+          method: 'POST',
+          body: data,
+          headers: { 'Accept': 'application/json' }
+        });
+        if(res.ok) {
+          reserveForm.style.display = 'none';
+          document.getElementById('formSuccess').style.display = 'block';
+        } else {
+          alert('送信に失敗しました。お手数ですがInstagramよりご連絡ください。');
+        }
+      });
+    }
+  </script>
+</body>
+</html>
